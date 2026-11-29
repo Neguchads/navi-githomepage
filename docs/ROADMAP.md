@@ -11,3 +11,8 @@
 Do not treat implementation as validated production readiness. Update status with actual evidence.
 
 Dependency audit: 28 flagged package entries remediated; full and production audit both zero on f918746. The permanent gate rejects new known advisories. Public API deployment review remains mandatory. Keep Scorecard on the default branch per upstream guidance; PR CodeQL and NAVI/native gates remain.
+
+## Shared project intelligence
+
+- [x] Document additive public integration boundary and launcher evidence source.
+- [ ] Review Core #41 and CHAD #8/#9, implement approved snapshot adapter in existing renderer and verify browser/publisher behavior.
