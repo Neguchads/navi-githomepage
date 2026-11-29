@@ -28,3 +28,7 @@ See [credits and license](../../CREDITS.md) for inspiration and provenance.
 `catalog.json` is a reviewed snapshot of NAVI Graphify's [portfolio contract](https://github.com/Neguchads/navi-graphify/blob/14648568e89a357e5fe87a2c47d8aa063b60be59/integrations/portfolio/catalog.json). `public-summaries.json` starts empty: optional numeric structural summaries must come from the NAVI public-only exporter and be reviewed before import. No raw graph or private graph enters this repository. Sector edges indicate editorial membership, not code dependencies.
 
 Run `node scripts/build-portfolio.mjs` from the root to regenerate the offline HTML and bilingual profile SVGs. `--check` verifies deterministic output. The profile uses a copy of the generated SVG; copy it after reviewed updates. The catalog source is pinned; update the snapshot and provenance together in a PR. No external fetch occurs in the browser.
+
+## Project intelligence
+
+See [integration candidate](../project-intelligence/README.md) for the shared CHAD/NAVI snapshot and launcher distribution view. Existing rendering and publication remain unchanged until review.
